@@ -10,7 +10,7 @@ details: |
   mrb_ensure_int_type
   mrb_get_args
   ```
-modified: '2026-09-11T14:14:44.897850Z'
+modified: '2026-12-02T14:26:48.718879Z'
 published: '2022-07-20T00:00:11.865502Z'
 references:
 - type: REPORT
@@ -44,6 +44,7 @@ affected:
   - 4.0.0
   - 4.1.0-rc
   - 4.1.0-rc2
+  - 4.1.0
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.2.0
