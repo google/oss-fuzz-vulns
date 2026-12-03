@@ -10,7 +10,7 @@ details: |
   dissect_form_urlencoded
   call_dissector_work
   ```
-modified: '2026-11-19T17:05:01.283519Z'
+modified: '2026-12-03T15:02:01.807987Z'
 published: '2022-09-09T00:01:54.157712Z'
 references:
 - type: REPORT
@@ -200,6 +200,10 @@ affected:
   - v4.4.21rc0
   - v4.6.10
   - v4.6.11rc0
+  - ssv1.0.0
+  - ssv1.0.1rc0
+  - v5.0.0
+  - v5.0.1rc0
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.2.0
