@@ -10,7 +10,7 @@ details: |
   dwg_write_dxfb
   llvmfuzz.c
   ```
-modified: '2026-12-02T14:28:34.251439Z'
+modified: '2026-12-03T14:20:09.968280Z'
 published: '2021-09-21T00:01:33.177403Z'
 references:
 - type: REPORT
@@ -971,5 +971,10 @@ affected:
   - 0.15.9426
   - 0.15.9447
   - 0.15.9454
+  - 0.15.9476
+  - 0.15.9486
+  - 0.15.9490
+  - 0.15.9497
+  - 0.15.9500
   ecosystem_specific:
     severity: MEDIUM
