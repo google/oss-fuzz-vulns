@@ -10,7 +10,7 @@ details: |
   Assimp::BVHLoader::ReadNode
   Assimp::BVHLoader::ReadNode
   ```
-modified: '2026-11-10T14:33:26.184997Z'
+modified: '2026-12-04T14:23:45.193897Z'
 published: '2026-08-08T00:19:59.393124Z'
 references:
 - type: REPORT
@@ -25,10 +25,12 @@ affected:
     repo: https://github.com/assimp/assimp.git
     events:
     - introduced: 16c50d7b53b5b6536599135004fb003c5e6f88b8
+    - fixed: 90c70509b9ff29728d696400e03c1eeb90d28fce
   versions:
   - v6.0.6
   ecosystem_specific:
     severity: HIGH
   database_specific:
+    fixed_range: 14d8125a6bd320081abf3ea8ed60839b6475bb82:90c70509b9ff29728d696400e03c1eeb90d28fce
     introduced_range: e86df1f8b139f4095653d37dc08622fa5d206663:e2fd15f8f78d99e08fd3d3f90d7add3bf310b122
 schema_version: 1.9.2
