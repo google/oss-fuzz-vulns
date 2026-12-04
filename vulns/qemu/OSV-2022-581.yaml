@@ -10,7 +10,7 @@ details: |
   megasas_mmio_write
   megasas_port_write
   ```
-modified: '2026-11-28T14:32:44.206757Z'
+modified: '2026-12-04T14:27:08.938163Z'
 published: '2022-07-14T00:00:45.644503Z'
 references:
 - type: REPORT
@@ -202,6 +202,7 @@ affected:
   - v11.2.0-rc2
   - v10.0.16
   - v11.1.4
+  - v11.2.0-rc3
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.3.0
