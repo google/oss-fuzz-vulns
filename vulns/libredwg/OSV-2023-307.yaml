@@ -10,7 +10,7 @@ details: |
   dwg_decode_entity
   dwg_decode_OLE2FRAME_private
   ```
-modified: '2026-12-04T14:12:44.494478Z'
+modified: '2026-12-05T14:31:14.625242Z'
 published: '2023-04-13T14:02:09.774988Z'
 references:
 - type: REPORT
@@ -895,6 +895,8 @@ affected:
   - 0.15.9500
   - 0.15.9508
   - 0.15.9511
+  - 0.15.9515
+  - 0.15.9517
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.4.0
