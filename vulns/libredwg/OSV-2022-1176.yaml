@@ -10,7 +10,7 @@ details: |
   llvmfuzz.c
   dwg_free
   ```
-modified: '2026-12-04T14:16:39.259935Z'
+modified: '2026-12-06T14:19:39.794162Z'
 published: '2022-11-18T13:00:26.857477Z'
 references:
 - type: REPORT
@@ -915,6 +915,11 @@ affected:
   - 0.15.9500
   - 0.15.9508
   - 0.15.9511
+  - 0.15.9515
+  - 0.15.9517
+  - 0.15.9520
+  - 0.15.9528
+  - 0.15.9536
   ecosystem_specific:
     severity: HIGH
 schema_version: 1.3.0
