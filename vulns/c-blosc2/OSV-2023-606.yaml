@@ -10,7 +10,7 @@ details: |
   ZSTD_decompress_usingDDict
   zstd_wrap_decompress
   ```
-modified: '2026-11-25T14:15:41.061700Z'
+modified: '2026-12-08T14:22:29.827250Z'
 published: '2023-07-23T14:01:02.159160Z'
 references:
 - type: REPORT
@@ -119,6 +119,7 @@ affected:
   - v3.7.0
   - v3.8.0
   - v3.9.0
+  - v3.9.1
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.6.0
