@@ -1,0 +1,91 @@
+id: OSV-2026-1248
+summary: UNKNOWN READ in renumber_by_map
+details: |
+  OSS-Fuzz report: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=557907623
+
+  ```
+  Crash type: UNKNOWN READ
+  Crash state:
+  renumber_by_map
+  renumber_by_map
+  renumber_by_map
+  ```
+modified: '2026-09-08T00:19:47.954634Z'
+published: '2026-09-08T00:19:47.954271Z'
+references:
+- type: REPORT
+  url: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=557907623
+affected:
+- package:
+    name: fluent-bit
+    ecosystem: OSS-Fuzz
+    purl: pkg:generic/fluent-bit
+  ranges:
+  - type: GIT
+    repo: https://github.com/fluent/fluent-bit/
+    events:
+    - introduced: ef3f0750c741ae4586a093adf747bb77c932bec7
+  versions:
+  - v4.2.1
+  - v4.2.2
+  - v5.0.0
+  - v5.0.0-dev-20260228
+  - v5.0.1
+  - v5.0.2
+  - v5.0.3
+  - v5.0.4
+  - v5.0.5
+  - v5.0.6
+  - v5.0.7
+  - v5.0.8
+  - v5.0.9
+  - v5.1.0
+  - v5.1.1
+  - v5.1.2
+  - v5.1.3
+  - v5.1.4
+  - v5.1.5
+  - v5.2.0
+  - v5.2.1
+  - wasm-browser-04030dcdb1594d6e4ec8148ea888770f21f1cf44
+  - wasm-browser-1834ac5371b2b8b9392ac9623b72e5fe5d1450d5
+  - wasm-browser-1a9b0d532ff372562f215e69d83555599bbaa06e
+  - wasm-browser-27d56241b467f792c2e676706ee3ba8a0559becf
+  - wasm-browser-287ff7a8a8ba603975390e2eb0044bcf1889a0b3
+  - wasm-browser-28ebf30c97d5bcb9ac6e3af3794023f1ebc92543
+  - wasm-browser-2c3ad6783158a35105f805d03ef9b83fd7162b94
+  - wasm-browser-364a2d700a05893618527fff8d4d1f9e5e2e35cd
+  - wasm-browser-3f825899ae8201721bc7f8ed96ab75da4b3802c5
+  - wasm-browser-41dcc3d1f91a758921a2b995e7f249905c776277
+  - wasm-browser-4aa872100d58f0a531a7193b73c0b603c7fa444c
+  - wasm-browser-56897ce0c2dbf7f36746be8f748def0b24712710
+  - wasm-browser-5b0f4538ca3db617c0f8f7fdabcfedeb138255de
+  - wasm-browser-64ca18d5ec8bf197b5abc60872dffc7d7b9c301d
+  - wasm-browser-75a9fdad84aa5697d10e456c77ae0f07671f4ad5
+  - wasm-browser-777de3a540d48dd2b8747197b6a7f45c6be12fff
+  - wasm-browser-78911a0ff0594a2198235a96d6048d72909ff041
+  - wasm-browser-7b338fc2be8cdecd361088dbab2d614da33c40c2
+  - wasm-browser-8590ef6a819e36b84ee14ae325f46ea10b3ef852
+  - wasm-browser-85c7030b29c4a9702fa0229efd9eb71736e03038
+  - wasm-browser-984519cb4e67041bdf1517bd5183cc063aa203e8
+  - wasm-browser-9c04b3bcfcb50a036692ab30f2added0cb682215
+  - wasm-browser-a0c6ac530896994398822df052015582e3830243
+  - wasm-browser-a88af96c92534e1bb0d585f63e97e41cd543a059
+  - wasm-browser-ac5c31a68ffb2288551e26c5e7e2c6537b93c6ed
+  - wasm-browser-c0479cb7f51fe5a7ecc83a438d66a10d94142818
+  - wasm-browser-c3a31b8eeb2811d3ff90b54e815c994b5b61d695
+  - wasm-browser-ce0a03aeed7d2c9a4cef293258db256a042bedb1
+  - wasm-browser-d83ce705c6abae6526dfdeecbc736aa199eda339
+  - wasm-browser-d9464c001e4ab5a17b8dac566e4f7ab25c2bcb0b
+  - wasm-browser-e0149076aeff009d35fd495e55379cb78f1eb53f
+  - wasm-browser-e090fbd054c82ae67f12ebe926600827b6cf5f48
+  - wasm-browser-e6e241196f1f5ea97f55fab39726e1fd8038d93e
+  - wasm-browser-f5a3cd20195a05542ec0b3e009084b0bce28ca54
+  - wasm-browser-f6c314476f1fc9d6aac2bff1154a33a40a8a721a
+  - wasm-browser-fc37563dc0ba8be6ac012e005885ab76924ee62a
+  - wasm-browser-fc966e90da4d99afc36bee42e3ac444dcab9372e
+  ecosystem_specific:
+    severity: MEDIUM
+  database_specific:
+    introduced_range: ae1445463ca03bac9b46147166c0ee00993363e8:10ebd3a354f2a052ac865960145fda844b3b120e
+schema_version: 1.9.3
