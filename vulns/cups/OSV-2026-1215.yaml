@@ -10,7 +10,7 @@ details: |
   ppdClose
   fuzz_ppd_gen_1.c
   ```
-modified: '2026-08-29T00:11:29.831486Z'
+modified: '2026-12-09T14:31:42.482689Z'
 published: '2026-08-29T00:11:29.831096Z'
 references:
 - type: REPORT
@@ -25,7 +25,10 @@ affected:
     repo: https://github.com/OpenPrinting/cups
     events:
     - introduced: 6e4a2c699948b5454a2c58b72aadb9d25a3b9353
+    - fixed: bf45db4367b24aa5044fd256003a681fe4210e36
   ecosystem_specific:
     severity: HIGH
+  database_specific:
+    fixed_range: 4fb4b58a88b9db93b183cd9f7ea7204bd21f9846:bf45db4367b24aa5044fd256003a681fe4210e36
   versions: []
 schema_version: 1.9.2
