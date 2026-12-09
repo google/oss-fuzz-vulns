@@ -10,7 +10,7 @@ details: |
   flb_sched_destroy
   flb_config_exit
   ```
-modified: '2026-12-03T14:21:22.816008Z'
+modified: '2026-12-09T14:25:51.331984Z'
 published: '2022-09-04T00:00:31.605787Z'
 references:
 - type: REPORT
@@ -171,6 +171,11 @@ affected:
   - wasm-browser-56897ce0c2dbf7f36746be8f748def0b24712710
   - wasm-browser-64ca18d5ec8bf197b5abc60872dffc7d7b9c301d
   - wasm-browser-ce0a03aeed7d2c9a4cef293258db256a042bedb1
+  - wasm-browser-531fa83e13a7ff81b0cb03b829366b2360f71a8d
+  - wasm-browser-7b2059dfe538379076425aa90bef58caae76df95
+  - wasm-browser-ba3f11e61197bb5216cfe8337dc3280b925e0fc1
+  - wasm-browser-bec20b14b6acd1d87a0305bfbd6e5a85d85495c2
+  - wasm-browser-e0113750005fcb5445afa511a54017d51957a632
   ecosystem_specific:
     severity: HIGH
 schema_version: 1.3.0
