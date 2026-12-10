@@ -10,7 +10,7 @@ details: |
   ZSTD_decompressMultiFrame
   ZSTD_decompressDCtx
   ```
-modified: '2026-12-08T14:17:34.841077Z'
+modified: '2026-12-10T14:23:34.221183Z'
 published: '2021-07-29T00:01:10.187569Z'
 references:
 - type: REPORT
@@ -119,5 +119,6 @@ affected:
   - v3.8.0
   - v3.9.0
   - v3.9.1
+  - v3.9.2
   ecosystem_specific:
     severity: MEDIUM
