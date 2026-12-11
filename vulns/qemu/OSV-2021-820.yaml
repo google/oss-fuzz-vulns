@@ -10,7 +10,7 @@ details: |
   virtio_gpu_set_scanout
   virtio_gpu_simple_process_cmd
   ```
-modified: '2026-12-04T14:27:03.107105Z'
+modified: '2026-12-11T14:32:10.425891Z'
 published: '2021-06-02T00:00:31.619765Z'
 references:
 - type: REPORT
@@ -209,5 +209,6 @@ affected:
   - v10.0.16
   - v11.1.4
   - v11.2.0-rc3
+  - v11.2.0-rc4
   ecosystem_specific:
     severity: MEDIUM
