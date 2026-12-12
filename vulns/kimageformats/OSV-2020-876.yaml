@@ -10,7 +10,7 @@ details: |
   XCFImageFormat::mergeLayerIntoImage
   XCFImageFormat::loadLayer
   ```
-modified: '2026-12-04T14:13:40.914435Z'
+modified: '2026-12-12T14:06:53.892299Z'
 published: '2020-07-14T22:13:55.541274Z'
 references:
 - type: REPORT
@@ -193,5 +193,6 @@ affected:
   - v6.32.0
   - v6.24.1
   - v6.33.0-rc1
+  - v6.33.0
   ecosystem_specific:
     severity: MEDIUM
