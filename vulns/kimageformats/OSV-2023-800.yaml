@@ -10,7 +10,7 @@ details: |
   XCFImageFormat::loadLevel
   XCFImageFormat::loadHierarchy
   ```
-modified: '2026-12-04T14:18:45.665132Z'
+modified: '2026-12-12T14:12:48.684156Z'
 published: '2023-09-07T14:00:27.693270Z'
 references:
 - type: REPORT
@@ -113,6 +113,7 @@ affected:
   - v6.32.0
   - v6.24.1
   - v6.33.0-rc1
+  - v6.33.0
   ecosystem_specific:
     severity: HIGH
   database_specific:
