@@ -10,7 +10,7 @@ details: |
   void decode_intra_prediction_internal<unsigned short>
   decode_intra_prediction
   ```
-modified: '2026-12-04T14:13:46.580491Z'
+modified: '2026-12-12T14:06:42.103068Z'
 published: '2021-03-31T00:01:03.787831Z'
 references:
 - type: REPORT
@@ -169,5 +169,6 @@ affected:
   - v6.32.0
   - v6.24.1
   - v6.33.0-rc1
+  - v6.33.0
   ecosystem_specific:
     severity: MEDIUM
