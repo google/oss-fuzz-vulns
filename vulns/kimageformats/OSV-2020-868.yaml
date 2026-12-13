@@ -10,7 +10,7 @@ details: |
   blend_untransformed_generic_rgb64
   fillRect_normalized
   ```
-modified: '2026-12-04T14:13:38.635819Z'
+modified: '2026-12-13T14:08:19.529675Z'
 published: '2020-07-14T22:13:50.828646Z'
 references:
 - type: REPORT
@@ -193,5 +193,6 @@ affected:
   - v6.32.0
   - v6.24.1
   - v6.33.0-rc1
+  - v6.33.0
   ecosystem_specific:
     severity: MEDIUM
