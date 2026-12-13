@@ -10,7 +10,7 @@ details: |
   generate_inter_prediction_samples
   decode_prediction_unit
   ```
-modified: '2026-12-05T14:24:59.161634Z'
+modified: '2026-12-13T14:08:38.757200Z'
 published: '2021-07-13T00:00:16.631711Z'
 references:
 - type: REPORT
@@ -169,5 +169,6 @@ affected:
   - v6.32.0
   - v6.24.1
   - v6.33.0-rc1
+  - v6.33.0
   ecosystem_specific:
     severity: MEDIUM
