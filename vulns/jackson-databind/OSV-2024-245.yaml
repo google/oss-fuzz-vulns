@@ -10,7 +10,7 @@ details: |
   com.github.javaparser.ast.expr.FieldAccessExpr.getMetaModel
   com.github.javaparser.ast.expr.FieldAccessExpr.getMetaModel
   ```
-modified: '2026-11-25T14:17:32.831033Z'
+modified: '2026-12-13T14:15:12.838853Z'
 published: '2024-04-08T00:11:03.595756Z'
 references:
 - type: REPORT
@@ -102,6 +102,9 @@ affected:
   - jackson-databind-3.3.0
   - jackson-databind-2.21.9
   - jackson-databind-3.1.9
+  - jackson-databind-2.18.13
+  - jackson-databind-2.21.10
+  - jackson-databind-2.23.1
   ecosystem_specific:
     severity: LOW
   database_specific:
