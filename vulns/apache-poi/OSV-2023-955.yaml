@@ -10,7 +10,7 @@ details: |
   org.apache.poi.ddf.EscherPropertyFactory.createProperties
   org.apache.poi.ddf.AbstractEscherOptRecord.fillFields
   ```
-modified: '2026-10-22T19:57:49.521843Z'
+modified: '2026-12-14T14:19:57.793752Z'
 published: '2023-10-03T13:03:23.482168Z'
 references:
 - type: REPORT
@@ -29,6 +29,7 @@ affected:
   - REL_5_5_0
   - REL_5_5_1
   - REL_6_0_0
+  - REL_6_0_1
   ecosystem_specific:
     severity: LOW
 schema_version: 1.6.0
