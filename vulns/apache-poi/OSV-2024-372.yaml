@@ -10,7 +10,7 @@ details: |
   java.base/java.lang.AbstractStringBuilder.ensureCapacityInternal
   java.base/java.lang.AbstractStringBuilder.append
   ```
-modified: '2026-10-22T20:54:17.753371Z'
+modified: '2026-12-14T14:20:36.911241Z'
 published: '2024-04-30T00:09:04.989259Z'
 references:
 - type: REPORT
@@ -29,6 +29,7 @@ affected:
   - REL_5_5_0
   - REL_5_5_1
   - REL_6_0_0
+  - REL_6_0_1
   ecosystem_specific:
     severity: LOW
 schema_version: 1.6.0
