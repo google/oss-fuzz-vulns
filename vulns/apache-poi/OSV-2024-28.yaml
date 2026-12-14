@@ -10,7 +10,7 @@ details: |
   java.base/java.util.ArrayList.grow
   java.base/java.util.ArrayList.grow
   ```
-modified: '2026-10-22T20:46:07.046872Z'
+modified: '2026-12-14T14:20:40.008664Z'
 published: '2024-01-21T00:12:30.613951Z'
 references:
 - type: REPORT
@@ -29,6 +29,7 @@ affected:
   - REL_5_5_0
   - REL_5_5_1
   - REL_6_0_0
+  - REL_6_0_1
   ecosystem_specific:
     severity: LOW
   database_specific:
