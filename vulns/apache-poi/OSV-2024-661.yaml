@@ -10,7 +10,7 @@ details: |
   org.apache.poi.xssf.eventusermodel.ReadOnlySharedStringsTable.startElement
   java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.startEleme
   ```
-modified: '2026-10-22T21:06:31.533798Z'
+modified: '2026-12-14T14:21:28.758598Z'
 published: '2024-07-18T00:05:57.665844Z'
 references:
 - type: REPORT
@@ -29,6 +29,7 @@ affected:
   - REL_5_5_0
   - REL_5_5_1
   - REL_6_0_0
+  - REL_6_0_1
   ecosystem_specific:
     severity: LOW
 schema_version: 1.6.0
