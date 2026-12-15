@@ -10,7 +10,7 @@ details: |
   Assimp::ColladaExporter::WriteControllerLibrary
   Assimp::ColladaExporter::WriteFile
   ```
-modified: '2026-11-10T14:33:36.996937Z'
+modified: '2026-12-15T14:17:11.968948Z'
 published: '2026-08-13T00:06:17.974842Z'
 references:
 - type: REPORT
@@ -25,10 +25,12 @@ affected:
     repo: https://github.com/assimp/assimp.git
     events:
     - introduced: 16c50d7b53b5b6536599135004fb003c5e6f88b8
+    - fixed: d53fbb91bcaba0f11bb2fed98bd48209c5505ea4
   versions:
   - v6.0.6
   ecosystem_specific:
     severity: MEDIUM
   database_specific:
     introduced_range: e86df1f8b139f4095653d37dc08622fa5d206663:e2fd15f8f78d99e08fd3d3f90d7add3bf310b122
+    fixed_range: e1380658ea0b47a549c8326d48ee86e3d07cf0c3:d53fbb91bcaba0f11bb2fed98bd48209c5505ea4
 schema_version: 1.9.2
