@@ -10,7 +10,7 @@ details: |
   osal_func
   posix_memalign
   ```
-modified: '2026-11-01T14:33:29.583242Z'
+modified: '2026-12-15T14:11:35.957684Z'
 published: '2023-03-26T13:00:12.135289Z'
 references:
 - type: REPORT
@@ -40,6 +40,7 @@ affected:
   - v1.8.5
   - v1.8.6
   - v1.8.7
+  - v1.8.8
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.4.0
