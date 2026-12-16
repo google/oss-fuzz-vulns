@@ -10,7 +10,7 @@ details: |
   Assimp::AMFImporter::Postprocess_BuildMeshSet
   Assimp::AMFImporter::Postprocess_BuildMeshSet
   ```
-modified: '2026-09-08T00:01:55.163714Z'
+modified: '2026-12-16T14:27:11.472722Z'
 published: '2026-09-08T00:01:55.163280Z'
 references:
 - type: REPORT
@@ -25,10 +25,12 @@ affected:
     repo: https://github.com/assimp/assimp.git
     events:
     - introduced: cac67afe479ac9be595d03bfa811d0e6a6baf39a
+    - fixed: d53fbb91bcaba0f11bb2fed98bd48209c5505ea4
   versions:
   - v6.0.6
   ecosystem_specific:
     severity: HIGH
   database_specific:
+    fixed_range: e1380658ea0b47a549c8326d48ee86e3d07cf0c3:d53fbb91bcaba0f11bb2fed98bd48209c5505ea4
     introduced_range: be3d938e3e22d364b38807a247b3593fa7b260bd:626219cdd32f8fb0891464f27663d2667078d7cc
 schema_version: 1.9.3
