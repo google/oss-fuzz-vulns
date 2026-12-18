@@ -10,7 +10,7 @@ details: |
   ZSTD_decompressSequencesLong
   ZSTD_decompressBlock_internal
   ```
-modified: '2026-12-11T14:23:51.352453Z'
+modified: '2026-12-18T14:16:50.987467Z'
 published: '2023-04-16T14:01:58.406534Z'
 references:
 - type: REPORT
@@ -121,6 +121,7 @@ affected:
   - v3.9.0
   - v3.9.1
   - v3.9.2
+  - v3.10.0
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.4.0
