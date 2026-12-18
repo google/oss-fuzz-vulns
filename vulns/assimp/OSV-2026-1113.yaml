@@ -10,7 +10,7 @@ details: |
   Assimp::MD5Importer::LoadMD5MeshFile
   Assimp::MD5Importer::InternReadFile
   ```
-modified: '2026-11-11T14:36:14.110017Z'
+modified: '2026-12-18T14:21:46.934903Z'
 published: '2026-08-04T00:18:00.468256Z'
 references:
 - type: REPORT
@@ -25,10 +25,12 @@ affected:
     repo: https://github.com/assimp/assimp.git
     events:
     - introduced: 16c50d7b53b5b6536599135004fb003c5e6f88b8
+    - fixed: e3dbffc62ab870f92e592501fae63c416edd05ba
   versions:
   - v6.0.6
   ecosystem_specific:
     severity: MEDIUM
   database_specific:
     introduced_range: e86df1f8b139f4095653d37dc08622fa5d206663:e2fd15f8f78d99e08fd3d3f90d7add3bf310b122
+    fixed_range: 3c9628a900af839f4b776ec9c0de3d87d704e4ae:e3dbffc62ab870f92e592501fae63c416edd05ba
 schema_version: 1.9.2
