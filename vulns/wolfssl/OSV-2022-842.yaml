@@ -10,7 +10,7 @@ details: |
   wc_ed448_sign_msg_ex
   wc_ed448_sign_msg
   ```
-modified: '2026-11-10T14:36:42.340167Z'
+modified: '2026-12-19T14:26:05.486479Z'
 published: '2022-09-05T00:00:28.251072Z'
 references:
 - type: REPORT
@@ -59,6 +59,7 @@ affected:
   - rust/wolfssl-wolfcrypt/v2.1.0
   - rust/wolfssl-wolfcrypt/v2.2.0
   - rust/wolfssl-wolfcrypt/v3.0.0
+  - v5.9.6-stable
   ecosystem_specific:
     severity: HIGH
 schema_version: 1.2.0
