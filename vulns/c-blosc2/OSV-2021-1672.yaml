@@ -10,7 +10,7 @@ details: |
   do_job
   blosc_run_decompression_with_context
   ```
-modified: '2026-12-18T14:12:44.260493Z'
+modified: '2026-12-21T14:18:02.647290Z'
 published: '2021-12-12T00:01:29.747137Z'
 references:
 - type: REPORT
@@ -122,6 +122,7 @@ affected:
   - v3.9.1
   - v3.9.2
   - v3.10.0
+  - v3.10.1
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.2.0
