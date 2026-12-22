@@ -1,0 +1,39 @@
+id: OSV-2026-1319
+summary: Use-of-uninitialized-value in FlateEncoder::getChar
+details: |
+  OSS-Fuzz report: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=564808676
+
+  ```
+  Crash type: Use-of-uninitialized-value
+  Crash state:
+  FlateEncoder::getChar
+  EncryptStream::lookChar
+  BaseCryptStream::getChar
+  ```
+modified: '2026-09-24T00:16:36.712393Z'
+published: '2026-09-24T00:16:36.712011Z'
+references:
+- type: REPORT
+  url: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=564808676
+affected:
+- package:
+    name: poppler
+    ecosystem: OSS-Fuzz
+    purl: pkg:generic/poppler
+  ranges:
+  - type: GIT
+    repo: https://gitlab.freedesktop.org/poppler/poppler.git
+    events:
+    - introduced: 6d353c88e99a72b6446a1ceaca7d835d49d40fb7
+  versions:
+  - poppler-26.07.0
+  - poppler-26.08.0
+  - poppler-26.09.0
+  - poppler-26.10.0
+  - poppler-26.11.0
+  - poppler-26.12.0
+  ecosystem_specific:
+    severity: MEDIUM
+  database_specific:
+    introduced_range: 8e89a7ada77debd75da21cda3d7800a8e1748dcf:d1e17fe6f7e406f9ac00e439a71010a6a98add76
+schema_version: 1.9.3
