@@ -11,7 +11,7 @@ details: |
   Assimp::XFileParser::GetNextToken
   Assimp::XFileParser::ParseDataObjectTemplate
   ```
-modified: '2026-11-11T14:36:09.929024Z'
+modified: '2026-12-22T14:24:05.929941Z'
 published: '2026-07-28T07:23:02.143330Z'
 references:
 - type: REPORT
@@ -26,10 +26,12 @@ affected:
     repo: https://github.com/assimp/assimp.git
     events:
     - introduced: 16c50d7b53b5b6536599135004fb003c5e6f88b8
+    - fixed: 60757a1050276267787cf82688816a972284c322
   versions:
   - v6.0.6
   ecosystem_specific:
     severity: MEDIUM
   database_specific:
     introduced_range: e86df1f8b139f4095653d37dc08622fa5d206663:e2fd15f8f78d99e08fd3d3f90d7add3bf310b122
+    fixed_range: 8b4672d548aeef3120a5e38825f6a8b0e161199b:60757a1050276267787cf82688816a972284c322
 schema_version: 1.9.1
