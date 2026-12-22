@@ -10,7 +10,7 @@ details: |
   java.base/java.nio.charset.CharsetEncoder.<init>
   java.base/java.nio.charset.CharsetEncoder.<init>
   ```
-modified: '2026-10-18T14:36:50.429655Z'
+modified: '2026-12-22T14:23:07.660110Z'
 published: '2025-07-15T00:09:03.936493Z'
 references:
 - type: REPORT
@@ -112,6 +112,9 @@ affected:
   - 2.0.66.android5
   - 2.0.66.android8
   - 2.0.66
+  - 2.0.67
+  - 2.0.67.android5
+  - 2.0.67.android8
   ecosystem_specific:
     severity: LOW
   database_specific:
