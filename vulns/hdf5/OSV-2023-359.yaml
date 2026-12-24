@@ -10,7 +10,7 @@ details: |
   H5O__cache_chk_serialize
   H5C__generate_image
   ```
-modified: '2026-11-25T14:29:52.097466Z'
+modified: '2026-12-24T15:01:02.928262Z'
 published: '2023-05-01T14:02:33.841821Z'
 references:
 - type: REPORT
@@ -67,6 +67,7 @@ affected:
   - snapshot-2.2.0-rc1
   - 2.2.0
   - 2.3.0
+  - 2.3.1
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.4.0
