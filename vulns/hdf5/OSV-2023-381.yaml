@@ -10,7 +10,7 @@ details: |
   H5FL_garbage_coll
   H5FL_term_package
   ```
-modified: '2026-11-25T14:29:49.896878Z'
+modified: '2026-12-24T15:01:29.844439Z'
 published: '2023-05-08T14:02:04.934252Z'
 references:
 - type: REPORT
@@ -41,6 +41,7 @@ affected:
   - snapshot-2.2.0-rc1
   - 2.2.0
   - 2.3.0
+  - 2.3.1
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.4.0
