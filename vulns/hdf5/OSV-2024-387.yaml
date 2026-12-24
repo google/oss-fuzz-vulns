@@ -10,7 +10,7 @@ details: |
   H5O__fsinfo_encode
   H5O_msg_flush
   ```
-modified: '2026-11-25T15:22:53.303548Z'
+modified: '2026-12-24T14:41:47.450387Z'
 published: '2024-04-30T00:13:39.184262Z'
 references:
 - type: REPORT
@@ -65,6 +65,7 @@ affected:
   - snapshot-2.2.0-rc1
   - 2.2.0
   - 2.3.0
+  - 2.3.1
   ecosystem_specific:
     severity: HIGH
 schema_version: 1.6.0
