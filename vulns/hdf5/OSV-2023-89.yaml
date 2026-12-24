@@ -10,7 +10,7 @@ details: |
   H5O_msg_flush
   H5O__chunk_serialize
   ```
-modified: '2026-11-25T15:04:12.358569Z'
+modified: '2026-12-24T14:40:47.631136Z'
 published: '2023-02-21T13:00:30.347876Z'
 references:
 - type: REPORT
@@ -67,6 +67,7 @@ affected:
   - snapshot-2.2.0-rc1
   - 2.2.0
   - 2.3.0
+  - 2.3.1
   ecosystem_specific:
     severity: HIGH
 schema_version: 1.4.0
