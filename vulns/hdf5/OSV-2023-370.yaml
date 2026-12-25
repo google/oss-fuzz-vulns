@@ -10,7 +10,7 @@ details: |
   H5FS_sect_add
   H5MF__add_sect
   ```
-modified: '2026-11-25T14:31:55.151752Z'
+modified: '2026-12-25T14:37:35.064555Z'
 published: '2023-05-06T14:01:04.165113Z'
 references:
 - type: REPORT
@@ -67,6 +67,7 @@ affected:
   - snapshot-2.2.0-rc1
   - 2.2.0
   - 2.3.0
+  - 2.3.1
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.4.0
