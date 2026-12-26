@@ -1,0 +1,36 @@
+id: OSV-2026-1445
+summary: Heap-buffer-overflow in Simd::Base::BgrToBgra
+details: |
+  OSS-Fuzz report: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=577079407
+
+  ```
+  Crash type: Heap-buffer-overflow READ 1
+  Crash state:
+  Simd::Base::BgrToBgra
+  Simd::Base::ImagePngLoader::ReadPalette
+  Simd::Base::ImagePngLoader::ParseFile
+  ```
+modified: '2026-10-25T00:19:49.792187Z'
+published: '2026-10-25T00:19:49.791693Z'
+references:
+- type: REPORT
+  url: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=577079407
+affected:
+- package:
+    name: simd
+    ecosystem: OSS-Fuzz
+    purl: pkg:generic/simd
+  ranges:
+  - type: GIT
+    repo: https://github.com/ermig1979/Simd
+    events:
+    - introduced: d55dafe15e2d5bfce09c664a4ecbef45cd61ac6d
+    - fixed: bb79fbb4ff49a43eb49bb3e0a1a662852d0ae4b3
+  versions:
+  - v8.0.167
+  ecosystem_specific:
+    severity: HIGH
+  database_specific:
+    fixed_range: ed5cc96576cb7cd7c26ee2fa98af95c69eaca55c:bb79fbb4ff49a43eb49bb3e0a1a662852d0ae4b3
+    introduced_range: 688144be47f345a31d0e041680c2006566ce4501:c9786ecc6c3df48bdd1e3179731a7e0f546e50db
+schema_version: 1.9.3
