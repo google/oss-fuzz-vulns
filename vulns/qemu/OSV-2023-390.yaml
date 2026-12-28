@@ -10,7 +10,7 @@ details: |
   memory_region_write_accessor
   memory_region_dispatch_write
   ```
-modified: '2026-12-17T14:41:15.005450Z'
+modified: '2026-12-28T14:37:11.112208Z'
 published: '2023-05-12T14:00:08.854823Z'
 references:
 - type: REPORT
@@ -199,6 +199,8 @@ affected:
   - v11.2.0-rc3
   - v11.2.0-rc4
   - v11.2.0
+  - v10.0.17
+  - v11.1.5
   ecosystem_specific:
     severity: MEDIUM
 schema_version: 1.4.0
