@@ -1,0 +1,35 @@
+id: OSV-2026-1587
+summary: UNKNOWN READ in ucl_state_machine
+details: |
+  OSS-Fuzz report: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=586655978
+
+  ```
+  Crash type: UNKNOWN READ
+  Crash state:
+  ucl_state_machine
+  ucl_parser_add_chunk_full
+  ucl_parser_add_fd_full
+  ```
+modified: '2026-11-19T00:02:29.301485Z'
+published: '2026-11-19T00:02:29.301014Z'
+references:
+- type: REPORT
+  url: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=586655978
+affected:
+- package:
+    name: rtpproxy
+    ecosystem: OSS-Fuzz
+    purl: pkg:generic/rtpproxy
+  ranges:
+  - type: GIT
+    repo: https://github.com/sippy/rtpproxy
+    events:
+    - introduced: e3329882cc4def46f15362a91c7d609b1b70fcab
+    - fixed: 95a19baf0d5ee49f25ab4d7ee30de96395727335
+  ecosystem_specific:
+    severity: MEDIUM
+  database_specific:
+    introduced_range: 0c50700747100492ad675cd71b9ace4e145c371c:11647ea8708f1b1a2b0c0dc5a4246de0a2273de3
+    fixed_range: 11647ea8708f1b1a2b0c0dc5a4246de0a2273de3:95a19baf0d5ee49f25ab4d7ee30de96395727335
+  versions: []
+schema_version: 1.9.3
