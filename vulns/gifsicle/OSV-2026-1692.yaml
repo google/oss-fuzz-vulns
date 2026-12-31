@@ -1,0 +1,36 @@
+id: OSV-2026-1692
+summary: Heap-buffer-overflow in frame_argument
+details: |
+  OSS-Fuzz report: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=591157033
+
+  ```
+  Crash type: Heap-buffer-overflow WRITE 4
+  Crash state:
+  frame_argument
+  gifsicle_main
+  run_once
+  ```
+modified: '2026-11-30T00:10:42.124088Z'
+published: '2026-11-30T00:10:42.123819Z'
+references:
+- type: REPORT
+  url: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=591157033
+affected:
+- package:
+    name: gifsicle
+    ecosystem: OSS-Fuzz
+    purl: pkg:generic/gifsicle
+  ranges:
+  - type: GIT
+    repo: https://github.com/kohler/gifsicle
+    events:
+    - introduced: ef938439fd48f88c31b5fe09440de8d428131ad6
+    - fixed: 66cf943444612d6d34833f3e104413b02dff277b
+  versions:
+  - v1.99
+  ecosystem_specific:
+    severity: HIGH
+  database_specific:
+    fixed_range: ef938439fd48f88c31b5fe09440de8d428131ad6:66cf943444612d6d34833f3e104413b02dff277b
+    introduced_range: unknown:ef938439fd48f88c31b5fe09440de8d428131ad6
+schema_version: 1.9.3
