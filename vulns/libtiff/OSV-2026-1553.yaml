@@ -1,0 +1,35 @@
+id: OSV-2026-1553
+summary: Heap-buffer-overflow in putcontig8bitYCbCr22tile
+details: |
+  OSS-Fuzz report: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=584660775
+
+  ```
+  Crash type: Heap-buffer-overflow READ 1
+  Crash state:
+  putcontig8bitYCbCr22tile
+  gtStripContig
+  TIFFReadRGBAImageOriented
+  ```
+modified: '2026-11-13T00:04:13.478971Z'
+published: '2026-11-13T00:04:13.478698Z'
+references:
+- type: REPORT
+  url: https://bugs.chromium.org/p/oss-fuzz/issues/detail?id=584660775
+affected:
+- package:
+    name: libtiff
+    ecosystem: OSS-Fuzz
+    purl: pkg:generic/libtiff
+  ranges:
+  - type: GIT
+    repo: https://gitlab.com/libtiff/libtiff
+    events:
+    - introduced: 108f4bf84ecc5c9a58e74e7b855eef3a75d0d527
+    - fixed: f895b1d90963f81a28fe70e9fda7f5aa4a8b74d4
+  ecosystem_specific:
+    severity: MEDIUM
+  database_specific:
+    fixed_range: fd29be793c10ba5c9eab479249626f5a17ca0714:f895b1d90963f81a28fe70e9fda7f5aa4a8b74d4
+    introduced_range: d23249978a7a99ea2e0752a476611914501577de:35c2763fa6281ad86396c011cc544bc4f68e6a0f
+  versions: []
+schema_version: 1.9.3
