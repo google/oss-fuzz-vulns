@@ -25,45 +25,10 @@ affected:
     repo: https://github.com/strukturag/libheif.git
     events:
     - introduced: 8bec5d258e1e6a1a9a6b04fd15716925cceadd17
-  versions:
-  - v1.16.2
-  - v1.17.0
-  - v1.17.1
-  - v1.17.2
-  - v1.17.3
-  - v1.17.4
-  - v1.17.5
-  - v1.17.6
-  - v1.18.0-rc1
-  - v1.18.0
-  - v1.18.1
-  - v1.18.2
-  - v1.19.0
-  - v1.19.1
-  - v1.19.2
-  - v1.19.3
-  - v1.19.4
-  - v1.19.5
-  - v1.19.6
-  - v1.19.7
-  - v1.19.8
-  - v1.20.0
-  - v1.20.1
-  - v1.20.2
-  - v1.21.0
-  - v1.21.1
-  - v1.21.2
-  - v1.22.0
-  - v1.22.1
-  - v1.22.2
-  - v1.23.0
-  - v1.23.1
-  - v1.23.2
-  - v1.23.3
-  - v1.23.4
-  - v1.23.5
-  - v1.23.6
-  - v1.23.7
+    - fixed: 7b6c39c2427f711f15c3d332e6ed6245d180fc43
+  versions: []
   ecosystem_specific:
     severity: MEDIUM
+  database_specific:
+    fixed_range: 4b8ab5f92ece873c9344a8641ce00ed3b52fe250:7b6c39c2427f711f15c3d332e6ed6245d180fc43
 schema_version: 1.6.0
